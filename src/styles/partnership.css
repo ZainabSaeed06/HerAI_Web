@@ -1,0 +1,233 @@
+/* HerAI partnership page — adapted for the existing Create React App project.
+   All styles are scoped to .herai-page so the rest of the site is unaffected. */
+.herai-page {
+  --brand-ivory: #fff3ec;
+  --brand-navy: #2e343b;
+  --brand-mauve: #947977;
+  --brand-rose: #d9aca3;
+  --brand-terracotta: #c28e80;
+  --brand-beige: #e6dace;
+  --background: var(--brand-ivory);
+  --foreground: var(--brand-navy);
+  --primary: var(--brand-navy);
+  --primary-foreground: var(--brand-ivory);
+  --secondary: var(--brand-rose);
+  --muted: var(--brand-beige);
+  --muted-foreground: #625c5b;
+  --accent: var(--brand-terracotta);
+  --border: #d7c5bd;
+  --botanical-ink: var(--brand-mauve);
+  --botanical-soft: var(--brand-rose);
+  --learn-surface: #f5e2dd;
+  --build-surface: var(--brand-beige);
+  --connect-surface: #eee1dc;
+  color: var(--foreground);
+  background: var(--background);
+  font-family: 'Lora', Georgia, serif;
+  overflow: clip;
+  line-height: 1.5;
+}
+.herai-page *, .herai-page *::before, .herai-page *::after { box-sizing: border-box; }
+.herai-page a { text-decoration: none; }
+.herai-page button { font: inherit; }
+.herai-page a:focus-visible, .herai-page button:focus-visible { outline: 2px solid var(--botanical-ink); outline-offset: 5px; }
+.herai-page ::selection { background: var(--secondary); color: var(--foreground); }
+.herai-page .wrap { width: 100%; max-width: 1168px; padding-inline: 40px; margin-inline: auto; }
+.herai-page .skip-link { position: fixed; top: -100px; left: 20px; z-index: 30; padding: 14px; background: var(--primary); color: var(--primary-foreground); }
+.herai-page .skip-link:focus { top: 10px; }
+.herai-page h1, .herai-page h2, .herai-page h3, .herai-page h4 { font-family: 'Playfair Display', Georgia, serif; }
+.herai-page .hero { position: relative; display: grid; grid-template-columns: 1.2fr 1fr; gap: 16px; padding-top: 57px; min-height: 700px; padding-bottom: 64px; }
+.herai-page .hero-content { position: relative; z-index: 2; }
+.herai-page .eyebrow { font-size: 10px; font-weight: 600; letter-spacing: 1.7px; display: inline-flex; align-items: center; gap: 9px; }
+.herai-page .hero-eyebrow { border: 1px solid var(--border); border-radius: 30px; padding: 9px 13px; background: #f6e5e0; }
+.herai-page .tiny-dot { display: inline-block; width: 6px; height: 6px; border-radius: 50%; background: var(--botanical-ink); flex-shrink: 0; }
+.herai-page h1 { margin: 26px 0 21px; font-size: clamp(40px, 4.5vw, 58px); font-weight: 400; letter-spacing: -1.8px; line-height: 1.16; }
+.herai-page h1 span { color: var(--foreground); font-weight: 400; font-style: italic; }
+.herai-page .hero-content > p { font-size: 14px; line-height: 1.85; color: var(--muted-foreground); margin: 0 0 26px; }
+.herai-page .button { display: inline-flex; align-items: center; justify-content: center; gap: 29px; font-size: 12px; font-weight: 550; padding: 15px 21px; border-radius: 2px; transition: background .2s, transform .2s; }
+.herai-page .hero-actions { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; }
+.herai-page .button-rose { background: var(--secondary); color: var(--foreground); min-width: 232px; border-radius: 28px; }
+.herai-page .button-rose:hover { background: var(--accent); transform: translateY(-2px); }
+.herai-page .button-primary { background: var(--primary); color: var(--primary-foreground); }
+.herai-page .button-primary:hover { background: #45464b; transform: translateY(-2px); }
+.herai-page .hero-affiliation { margin-top: 36px; display: flex; align-items: center; gap: 12px; color: var(--muted-foreground); }
+.herai-page .hero-affiliation div { font-size: 11px; font-weight: 550; color: var(--foreground); }
+.herai-page .hero-affiliation span { display: block; margin-top: 3px; font-size: 10px; font-weight: 400; color: var(--muted-foreground); }
+.herai-page .hero-bottom { position: absolute; bottom: 22px; left: 40px; right: 40px; border-top: 1px solid var(--border); padding-top: 19px; display: flex; justify-content: space-between; align-items: center; }
+.herai-page .hero-bottom > span { font-size: 11px; font-style: italic; line-height: 1.8; max-width: 92%; color: var(--muted-foreground); }
+.herai-page .hero-bottom a { color: var(--foreground); }
+.herai-page .botanical-art { position: relative; height: 495px; margin-top: -8px; isolation: isolate; }
+.herai-page .organic-shape { position: absolute; z-index: -1; }
+.herai-page .shape-rose { inset: 42px 20px 54px 55px; background: var(--secondary); border-radius: 48% 52% 36% 64% / 58% 36% 64% 42%; transform: rotate(-12deg); }
+.herai-page .shape-beige { width: 210px; height: 260px; right: -10px; bottom: 45px; background: #e8ddd2; border-radius: 55% 45% 60% 40% / 38% 62% 38% 62%; transform: rotate(22deg); }
+.herai-page .botanical-linework { position: absolute; width: 100%; height: 100%; inset: 0; overflow: visible; }
+.herai-page .botanical-stem { stroke: var(--foreground); stroke-width: 1.25; }
+.herai-page .flow-line { stroke: var(--botanical-ink); stroke-width: 1; opacity: .6; }
+.herai-page .connection-linework { stroke: var(--foreground); stroke-width: 1; opacity: .4; }
+.herai-page .connection-linework circle { fill: var(--background); }
+.herai-page .art-coordinate { position: absolute; right: 5px; top: 18px; color: var(--muted-foreground); font-size: 8px; letter-spacing: 1px; }
+.herai-page .art-note { position: absolute; right: 7px; bottom: 49px; background: rgba(255,243,236,.9); border: 1px solid var(--border); backdrop-filter: blur(8px); padding: 20px 24px 20px 36px; border-radius: 2px; box-shadow: 0 10px 30px rgba(46,52,59,.07); font-size: 11px; line-height: 1.8; transform: rotate(-4deg); color: var(--muted-foreground); }
+.herai-page .art-note .tiny-dot { position: absolute; left: 20px; top: 27px; background: var(--accent); }
+.herai-page .art-note > span:last-child { font-family: 'Playfair Display', Georgia, serif; font-weight: 500; font-style: italic; color: var(--foreground); }
+.herai-page .art-caption { position: absolute; bottom: 0; left: 87px; font-size: 8px; letter-spacing: 1.6px; color: var(--muted-foreground); }
+.herai-page .mission-strip { min-height: 85px; display: flex; align-items: center; justify-content: center; gap: 36px; background: var(--brand-mauve); color: var(--primary-foreground); padding: 15px 30px; }
+.herai-page .mission-strip > span { font-size: 11px; letter-spacing: 1.8px; font-weight: 550; }
+.herai-page .mission-strip .strip-star { font-size: 25px; font-weight: 400; color: var(--primary-foreground); }
+.herai-page .mission-strip .strip-line { height: 26px; width: 1px; background: rgba(46,52,59,.2); margin-inline: 10px; }
+.herai-page .mission-strip > span:last-child { letter-spacing: 0; font-size: 12px; font-weight: 400; color: var(--primary-foreground); font-style: italic; }
+.herai-page .about-section { padding-top: 92px; padding-bottom: 100px; }
+.herai-page .section-label { display: flex; gap: 12px; align-items: center; font-size: 9px; letter-spacing: 1.6px; font-weight: 550; }
+.herai-page .section-label > span:first-child { font-size: 9px; letter-spacing: 0; color: var(--muted-foreground); border: 1px solid var(--border); padding: 5px 7px; border-radius: 4px; }
+.herai-page .about-intro { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; margin-top: 42px; align-items: center; }
+.herai-page .community-panel { min-height: 400px; background: var(--connect-surface); padding: 45px 35px; display: flex; flex-direction: column; justify-content: center; position: relative; border-radius: 2px 60px 2px 2px; }
+.herai-page .community-panel > svg { margin-bottom: 32px; color: var(--foreground); }
+.herai-page .about-copy h3 { font-size: 27px; line-height: 1.4; font-weight: 400; margin: 0 0 24px; }
+.herai-page .about-link { display: inline-flex; align-items: center; gap: 15px; color: var(--foreground); border-bottom: 1px solid var(--border); padding-bottom: 8px; margin-top: 25px; font-size: 12px; }
+.herai-page h2 { font-size: 39px; font-weight: 400; letter-spacing: -.8px; line-height: 1.25; margin: 0; }
+.herai-page h2 span { color: var(--foreground); font-style: italic; }
+.herai-page .founded { display: flex; gap: 9px; align-items: center; font-size: 8px; letter-spacing: 1.3px; color: var(--muted-foreground); margin-top: 24px; }
+.herai-page .founded .tiny-dot { width: 5px; height: 5px; }
+.herai-page .about-copy p { color: var(--muted-foreground); font-size: 13px; line-height: 1.9; margin: 15px 0 0; }
+.herai-page .about-copy .lead { font-size: 16px; color: var(--foreground); line-height: 1.65; margin-top: 0; }
+.herai-page .initiatives-heading { display: flex; justify-content: space-between; align-items: center; margin-top: 49px; margin-bottom: 17px; scroll-margin-top: 40px; }
+.herai-page .initiatives-heading > span:first-child { font-size: 8px; letter-spacing: 1.3px; color: var(--muted-foreground); }
+.herai-page .initiatives-heading > span:last-child { display: flex; align-items: center; gap: 12px; font-size: 10px; color: var(--muted-foreground); }
+.herai-page .initiative-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 78px; scroll-margin-top: 40px; }
+.herai-page .initiative-card { border: 1px solid rgba(148,121,119,.3); border-radius: 2px 36px 2px 2px; padding: 30px 25px 23px; transition: transform .25s, box-shadow .25s; }
+.herai-page .initiative-card:hover { transform: translateY(-5px); box-shadow: 0 12px 24px rgba(46,52,59,.06); }
+.herai-page .learn { background: var(--learn-surface); }
+.herai-page .build { background: var(--build-surface); margin-top: 20px; }
+.herai-page .connect { background: var(--connect-surface); margin-top: 40px; }
+.herai-page .card-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 25px; }
+.herai-page .card-icon { border: 1px solid rgba(46,52,59,.15); background: rgba(255,243,236,.55); border-radius: 50%; width: 47px; height: 47px; display: grid; place-items: center; }
+.herai-page .card-number { font-family: 'Playfair Display', Georgia, serif; color: var(--muted-foreground); opacity: .6; font-size: 11px; }
+.herai-page .initiative-card h3 { font-size: 22px; font-weight: 600; letter-spacing: -.5px; margin: 0 0 8px; }
+.herai-page .initiative-card h4 { font-size: 14px; font-weight: 600; margin: 0 0 13px; }
+.herai-page .initiative-card p { font-size: 12px; line-height: 1.9; color: var(--muted-foreground); min-height: 64px; margin: 0 0 24px; }
+.herai-page .card-bottom { border-top: 1px solid rgba(46,52,59,.12); padding-top: 15px; display: flex; justify-content: space-between; align-items: center; }
+.herai-page .card-bottom > span { font-size: 7px; letter-spacing: 1.1px; font-weight: 550; }
+.herai-page .impact-section { background: var(--background); color: var(--foreground); scroll-margin-top: 0; }
+.herai-page .impact-body { padding-top: 25px; padding-bottom: 48px; }
+.herai-page .impact-area-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 32px; margin-top: 24px; }
+.herai-page .impact-area-card { background: #f1d6d0; border-radius: 6px; padding: 27px 28px; min-height: 180px; }
+.herai-page .impact-area-card:nth-child(2), .herai-page .impact-area-card:nth-child(3) { background: #f7e6e1; }
+.herai-page .impact-area-card h3 { font-family: 'Playfair Display', Georgia, serif; font-size: 23px; font-weight: 400; margin: 12px 0 9px; }
+.herai-page .impact-area-card p { color: var(--foreground); font-size: 14px; line-height: 1.85; margin: 0; }
+.herai-page .impact-numbers { margin-top: 65px; text-align: center; }
+.herai-page .impact-numbers > h3 { font-family: 'Lora', Georgia, serif; font-size: 14px; font-weight: 400; margin: 0 0 16px; }
+.herai-page .stats-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+.herai-page .stat { background: #f7e6e1; border-radius: 8px; padding: 17px 12px; }
+.herai-page .stat-value { font-family: 'Playfair Display', Georgia, serif; font-size: 32px; line-height: 1.2; }
+.herai-page .stat h3 { font-family: 'Lora', Georgia, serif; font-size: 12px; font-weight: 400; margin: 6px 0 0; }
+.herai-page .stat p { font-size: 11px; margin: 6px 0 0; }
+.herai-page .impact-partners { text-align: center; color: var(--muted-foreground); font-size: 11px; line-height: 1.8; margin: 23px 0 0; }
+.herai-page .past-events-section { padding-top: 64px; padding-bottom: 92px; scroll-margin-top: 32px; }
+.herai-page .events-heading { display: grid; grid-template-columns: 1.1fr .9fr; gap: 60px; align-items: end; margin-top: 35px; }
+.herai-page .events-heading h2 { font-size: 39px; }
+.herai-page .events-heading p { color: var(--muted-foreground); font-size: 13px; line-height: 1.9; margin: 0 0 4px; max-width: 390px; }
+.herai-page .events-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 25px; margin-top: 43px; }
+.herai-page .event-card { overflow: hidden; background: #f7e9e4; border: 1px solid rgba(148,121,119,.25); border-radius: 3px 46px 3px 3px; }
+.herai-page .event-card-featured { grid-column: 1 / -1; display: grid; grid-template-columns: 1.08fr .92fr; }
+.herai-page .event-artwork { position: relative; min-height: 230px; overflow: hidden; isolation: isolate; background: var(--brand-rose); }
+.herai-page .event-card-featured .event-artwork { min-height: 365px; }
+.herai-page .event-artwork-community { background: var(--brand-beige); }
+.herai-page .event-artwork-spotlight { background: #b39a98; }
+.herai-page .event-organic { position: absolute; display: block; z-index: -1; }
+.herai-page .event-organic-one { width: 73%; height: 93%; left: -9%; bottom: -31%; background: rgba(255,243,236,.37); border-radius: 58% 42% 63% 37% / 42% 58% 42% 58%; transform: rotate(19deg); }
+.herai-page .event-organic-two { width: 55%; height: 77%; right: -12%; top: -20%; background: rgba(194,142,128,.57); border-radius: 43% 57% 37% 63% / 55% 39% 61% 45%; transform: rotate(-18deg); }
+.herai-page .event-artwork-community .event-organic-two { background: rgba(217,172,163,.7); }
+.herai-page .event-artwork-spotlight .event-organic-one { background: rgba(217,172,163,.47); }
+.herai-page .event-linework { position: absolute; inset: 0; width: 100%; height: 100%; stroke: rgba(46,52,59,.64); stroke-width: 1.15; }
+.herai-page .event-icon { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); display: grid; place-items: center; width: 88px; height: 88px; border: 1px solid rgba(46,52,59,.31); border-radius: 50%; color: var(--foreground); background: rgba(255,243,236,.24); }
+.herai-page .event-art-label { position: absolute; left: 25px; bottom: 22px; font-size: 8px; letter-spacing: 1.7px; color: var(--foreground); }
+.herai-page .event-card-copy { padding: 27px 29px 31px; }
+.herai-page .event-card-featured .event-card-copy { display: flex; flex-direction: column; justify-content: center; padding: 39px 43px; }
+.herai-page .event-category { color: var(--muted-foreground); font-size: 8px; letter-spacing: 1.4px; font-weight: 550; }
+.herai-page .event-card h3 { font-size: 26px; line-height: 1.3; font-weight: 400; margin: 12px 0 14px; }
+.herai-page .event-card-featured h3 { font-size: 32px; }
+.herai-page .event-card p { color: var(--muted-foreground); font-size: 13px; line-height: 1.9; margin: 0; }
+
+@media (min-width: 1400px) {
+  .herai-page .wrap { max-width: 1270px; }
+  .herai-page .hero { min-height: 710px; padding-top: 65px; }
+  .herai-page h1 { font-size: 64px; }
+  .herai-page .botanical-art { margin-top: 20px; }
+}
+@media (max-width: 900px) {
+  .herai-page .wrap { padding-inline: 28px; }
+  .herai-page .hero { min-height: 585px; padding-top: 37px; }
+  .herai-page h1 { font-size: 43px; letter-spacing: -1px; }
+  .herai-page .hero-content > p { font-size: 12px; }
+  .herai-page .hero-bottom { left: 28px; right: 28px; }
+  .herai-page .botanical-art { transform: scale(.9); transform-origin: center; margin-inline: -20px; }
+  .herai-page .mission-strip { gap: 20px; }
+  .herai-page .mission-strip > span { font-size: 9px; }
+  .herai-page .mission-strip > span:last-child { font-size: 10px; }
+  .herai-page .about-intro { gap: 35px; }
+  .herai-page h2 { font-size: 32px; }
+  .herai-page .initiative-card { padding: 22px 19px 17px; }
+  .herai-page .initiative-card h4 { font-size: 11px; }
+  .herai-page .initiative-card p { min-height: 85px; }
+  .herai-page .events-heading { gap: 35px; }
+  .herai-page .event-card-featured .event-card-copy { padding: 30px; }
+}
+@media (max-width: 640px) {
+  .herai-page .wrap { padding-inline: 23px; }
+  .herai-page .hero { display: flex; flex-direction: column; padding-top: 28px; padding-bottom: 65px; min-height: 0; }
+  .herai-page .eyebrow { font-size: 8px; letter-spacing: 1.3px; }
+  .herai-page .hero-eyebrow { padding: 8px 11px; }
+  .herai-page h1 { font-size: clamp(37px, 10.2vw, 56px); letter-spacing: -1px; margin-top: 24px; }
+  .herai-page .hero-content > p { font-size: 12px; line-height: 1.85; max-width: 330px; }
+  .herai-page .hero-affiliation { margin-top: 27px; }
+  .herai-page .botanical-art { height: 380px; transform: none; margin: 20px 0 0; }
+  .herai-page .art-coordinate { top: 9px; right: 18px; font-size: 7px; }
+  .herai-page .art-caption { left: 55px; font-size: 7px; }
+  .herai-page .art-note { bottom: 33px; right: 16px; font-size: 10px; }
+  .herai-page .hero-bottom { left: 23px; right: 23px; bottom: 17px; padding-top: 15px; }
+  .herai-page .hero-bottom > span { font-size: 8px; }
+  .herai-page .community-panel { min-height: 310px; padding: 35px 26px; }
+  .herai-page .about-copy h3 { font-size: 26px; }
+  .herai-page .mission-strip { flex-wrap: wrap; min-height: 99px; padding: 17px 18px; gap: 14px; }
+  .herai-page .mission-strip > span { font-size: 8px; letter-spacing: 1px; }
+  .herai-page .mission-strip .strip-star { font-size: 21px; }
+  .herai-page .mission-strip .strip-line { display: none; }
+  .herai-page .mission-strip > span:last-child { width: 100%; text-align: center; font-size: 10px; }
+  .herai-page .about-section { padding-top: 49px; padding-bottom: 49px; }
+  .herai-page .section-label { font-size: 8px; }
+  .herai-page .about-intro { grid-template-columns: 1fr; gap: 29px; margin-top: 24px; }
+  .herai-page h2 { font-size: 34px; letter-spacing: -.6px; }
+  .herai-page .founded { margin-top: 20px; font-size: 7px; }
+  .herai-page .about-copy .lead { font-size: 15px; }
+  .herai-page .about-copy p { font-size: 12px; }
+  .herai-page .initiatives-heading { margin-top: 36px; }
+  .herai-page .initiatives-heading > span:first-child { font-size: 7px; }
+  .herai-page .initiatives-heading > span:last-child { display: none; }
+  .herai-page .initiative-grid { grid-template-columns: 1fr; gap: 14px; margin-top: 64px; }
+  .herai-page .initiative-card { padding: 24px; margin-top: 0; }
+  .herai-page .card-top { margin-bottom: 20px; }
+  .herai-page .initiative-card h3 { font-size: 24px; }
+  .herai-page .initiative-card h4 { font-size: 13px; }
+  .herai-page .initiative-card p { font-size: 12px; min-height: 0; margin-bottom: 22px; }
+  .herai-page .card-bottom > span { font-size: 8px; }
+  .herai-page .impact-body { padding-top: 23px; padding-bottom: 35px; }
+  .herai-page .impact-area-grid { grid-template-columns: 1fr; gap: 18px; margin-top: 20px; }
+  .herai-page .impact-area-card { padding: 24px; min-height: 155px; }
+  .herai-page .impact-area-card h3 { font-size: 22px; }
+  .herai-page .impact-numbers { margin-top: 37px; }
+  .herai-page .stats-grid { grid-template-columns: 1fr; gap: 12px; }
+  .herai-page .stat { padding: 17px 12px; }
+  .herai-page .stat-value { font-size: 30px; }
+  .herai-page .past-events-section { padding-top: 43px; padding-bottom: 54px; }
+  .herai-page .events-heading { grid-template-columns: 1fr; gap: 18px; margin-top: 25px; }
+  .herai-page .events-heading h2 { font-size: 32px; }
+  .herai-page .events-heading p { font-size: 12px; }
+  .herai-page .events-grid { grid-template-columns: 1fr; gap: 20px; margin-top: 29px; }
+  .herai-page .event-card-featured { grid-column: auto; display: block; }
+  .herai-page .event-card-featured .event-artwork, .herai-page .event-artwork { min-height: 235px; }
+  .herai-page .event-card-featured .event-card-copy, .herai-page .event-card-copy { padding: 25px 24px 28px; }
+  .herai-page .event-card-featured h3, .herai-page .event-card h3 { font-size: 26px; }
+  .herai-page .desktop-break { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .herai-page *, .herai-page *::before, .herai-page *::after { transition: none !important; animation: none !important; }
+}

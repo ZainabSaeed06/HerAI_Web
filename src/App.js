@@ -13,6 +13,7 @@ import Event from "./pages/Event.js";
 import StudyPlan from "./pages/studyPlan.js";
 import EventsRevamp from "./pages/EventsRevamp.js";
 import Workshops from "./pages/Workshops"; 
+import Sponsorship from "./pages/Sponsorship";
 import ScrollToTop from "./components/ScrollToTop.js";
 import Profile from "./pages/Profile.js";
 
@@ -26,6 +27,7 @@ function App() {
                 <Route path="/about" Component={About} />
                 <Route path="/contact" Component={Contact} />
                 <Route path="/events" Component={Events} />
+                <Route path="/Sponsorship" Component={Sponsorship} />
                 <Route path="/workshops" Component={Workshops} /> 
                 <Route path="/login" Component={Login} />
                 <Route path="/events/:eventTitle" Component={Event} />

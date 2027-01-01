@@ -17,6 +17,7 @@
     "aws-sdk": "^2.1528.0",
     "caniuse-lite": "^1.0.30001757",
     "ldrs": "^1.1.9",
+    "lucide-react": "^1.98.0",
     "postcss": "^8.4.31",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",

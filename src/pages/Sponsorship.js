@@ -1,17 +1,8 @@
-import "../styles/sponsorship.css";
-import React from 'react';
-import { useState } from 'react';
-
+import React from "react";
+import { PartnershipPage } from "../components/PartnershipPage";
 
 const Sponsorship = () => {
-
-    return(
-        // code goes here
-        <div className="sponsorship-container">
-        
-           
-        </div>
-    )
-}
+    return <PartnershipPage />;
+};
 
 export default Sponsorship;
