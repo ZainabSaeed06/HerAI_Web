@@ -1,5 +1,5 @@
 import "../styles/partnership.css";
-import { ArrowUpRight, ArrowDown, Sparkles, Code2, Users, GraduationCap } from "lucide-react";
+import { ArrowUpRight, ArrowDown, Sparkles, Code2, Users, GraduationCap, Handshake } from "lucide-react";
 
 export function Wordmark() {
   return <span className="wordmark" aria-label="HerAI temporary wordmark">her<span>AI</span><i aria-hidden="true">✳</i></span>;
@@ -68,7 +68,7 @@ export function About() {
 const impactAreas = [
   { title: "Technical Education", description: "Through hands-on workshops in artificial intelligence, software development, and emerging technologies, HerAI helps students build practical technical skills beyond the classroom. Our initiatives encourage students to experiment with new tools, strengthen their problem-solving abilities, and gain confidence applying technology to real-world challenges.", Icon: GraduationCap },
   { title: "Community Building", description: "Through hackathons, game nights, and community events, HerAI creates welcoming spaces where students can connect, collaborate, and learn from one another. These experiences foster meaningful relationships across academic disciplines while building a supportive community where students feel encouraged to explore technology together.", Icon: Users },
-  { title: "Industry Connections", description: "HerAI bridges the gap between academic learning and the technology industry through networking events, industry panels, and professional development opportunities. By connecting students with industry professionals and supporting meaningful engagement with companies, we help members explore career pathways, gain industry insights, and build valuable professional relationships.", Icon: ArrowUpRight },
+  { title: "Industry Connections", description: "HerAI bridges the gap between academic learning and the technology industry through networking events, industry panels, and professional development opportunities. By connecting students with industry professionals and supporting meaningful engagement with companies, we help members explore career pathways, gain industry insights, and build valuable professional relationships.", Icon: Handshake },
   { title: "Innovation & Projects", description: "Through initiatives such as our AI Spotlight Series, HerAI celebrates the contributions, experiences, and achievements of women working in artificial intelligence and technology. We also encourage students to explore emerging ideas, showcase innovation, and recognize the diverse perspectives shaping the future of the tech industry.", Icon: Code2 },
 ];
 
